@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+html, body, #root {
+  height: 100%;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  text-align: center;
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  height: 100%; 
+  width: 100%;
+  padding: 0;
+  max-width: 100%;
+  background-color: beige;
+
+}
+
+.row{
+  border: 1px dashed green;
+}
+
+.title{
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: aqua;
+  background-color: cadetblue;
+}
+
+.center{
+  flex: 0 0 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.maps-container{
+  flex: 1 1 auto; /* takes remaining space */
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+}
+
+.map-column{
+  flex: 1 1 50%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid black;  
+  width: 50%;
+  height: 100%;
+  animation-name: spin
+  animation-duration: 20s;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+#viewDiv1, #viewDiv2{
+  width: 100%;
+  height: auto; /* height driven by flex */
+}
+
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
