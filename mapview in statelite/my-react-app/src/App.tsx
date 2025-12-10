@@ -15,6 +15,7 @@ function App() {
     });
 
     // Create second map
+    //comment
     const map2 = new Map({
       basemap: "topo-3d"
     });
